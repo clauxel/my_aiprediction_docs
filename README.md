@@ -65,6 +65,14 @@ For example, a company with **8% revenue growth** and an operating margin fallin
 
 For sports, the report can identify a favored team, explain the evidence, and discuss how venue or player availability could change the call. These examples illustrate the report format and reasoning; they are not additional evidence for the aggregate accuracy figure.
 
+## AI Football Prediction
+
+Explore a soccer match before kickoff with [AI Football Prediction](https://aiprediction.io/ai-football-prediction/). Build a focused match question using the teams, competition, kickoff time, and any source links or match notes. Choose whether to assess the result after 90 minutes plus added time or which team qualifies, then review your prepared question and open it in the AI Prediction console.
+
+Use the analysis to compare the case for each team and a draw, examine player availability and match context, and revisit the forecast when confirmed lineups arrive. Preparing the question is free; sending it for analysis in the console uses credits.
+
+[**Explore AI Football Prediction →**](https://aiprediction.io/ai-football-prediction/)
+
 ## Try it in a few steps
 
 1. Visit [aiprediction.io](https://aiprediction.io/).
