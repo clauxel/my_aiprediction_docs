@@ -2,7 +2,7 @@
 
 ### What’s most likely to happen—and why?
 
-[**Try AI Prediction for free →**](https://aiprediction.io/)
+[**Try AI Prediction for free →**](https://aiprediction.io/) · [Read the forecast guide](https://clauxel.github.io/aiprediction/)
 
 AI Prediction turns a question about the future into a reasoned forecast you can explore. Compare perspectives, challenge assumptions, and see what could change the outcome—from a sports matchup to a market move or a product launch.
 
